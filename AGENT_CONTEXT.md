@@ -1,6 +1,18 @@
 # Agent Context File — GenderPark Project
 **Generated:** 2026-05-24  
+**Repo:** https://github.com/Anishg198/genderbiaswork  
 **Purpose:** Complete handoff document for next agent. Read everything before touching any file.
+
+---
+
+## 0. Large Files Not in Repo (Regenerate Locally)
+
+`results/roberta_debiased/model.safetensors` (~480MB) is excluded from git (GitHub 100MB limit).  
+Regenerate with:
+```bash
+python roberta_baseline.py --train --evaluate
+```
+This retrains RoBERTa-CDA with binary labels on `cda_augmented.jsonl` and saves the model to `results/roberta_debiased/`. Takes ~25 min on CPU, faster on GPU. All other result files (`results/roberta-cda_winobias_results.csv`, `results/bootstrap_cis.csv`, `results/mcnemar_tests.csv`) are already in the repo.
 
 ---
 
