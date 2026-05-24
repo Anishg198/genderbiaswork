@@ -1,0 +1,4 @@
+model_a,model_b,n_paired,b_a_right_b_wrong,c_a_wrong_b_right,p_value,significant
+brock,roberta-cda,448,41,11,5.8e-05,True
+brock,shakespeare,374,50,36,0.160967,False
+roberta-cda,shakespeare,403,34,46,0.218758,False
